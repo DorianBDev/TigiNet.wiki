@@ -38,3 +38,7 @@ This sample project is organized in 'Module', each can be build separately. Each
 Each module can be configured in his *CMakeLists.txt*.
 
 You can have *Shared Headers* in *inc/*.
+
+### Other
+
+ - **If you want to add a file with Visual Studio, add it manually and not in VS !**
