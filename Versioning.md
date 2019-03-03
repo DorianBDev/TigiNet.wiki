@@ -15,3 +15,4 @@
 ### Other :
  - See : git tag commands, git commands for changing branch.
  - Use git describe to know the version of a commit (with the form : vMAJOR.MINOR.PATCH-{release/nightly/hotfix/rc}-{Number of commit for this verison}-{actual commit hash} )
+ - One commit per module (e.g : [Core] Changement in core.)
